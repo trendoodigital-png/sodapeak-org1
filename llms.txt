@@ -1,0 +1,30 @@
+# SodaPeak Product Guide
+
+> Independent, affiliate-funded information page about SodaPeak, a gummy dietary supplement marketed for men's vitality. Not the manufacturer or seller. Facts checked 27 November 2026.
+
+## Key facts
+- Form and serving: chewable gummy, 1 gummy once daily per the label.
+- Supply: 30 gummies per bottle, about 30 days.
+- Allergens: the label carries no allergen statement; each gummy has 5 mg caffeine and 3 g added sugar.
+- No clinical trial of the finished product was found.
+- The label says "Assembled in the USA"; the sales page says "Manufactured in the USA with globally sourced ingredients."
+- Listed ingredients: Muira Puama Extract; Maca Extract; Catuaba Extract; Green Tea Extract; Caffeine 5 mg; Ashwagandha; L-Arginine; Tribulus Terrestris; Horny Goat Weed Extract
+- Package prices shown: 2 Bottles $79/bottle ($9.99 Shipping), 3 Bottles $69/bottle (FREE Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://sodapeak-org.vercel.app/): overview and product information
+- [Ingredients](https://sodapeak-org.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://sodapeak-org.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://sodapeak-org.vercel.app/#pricing): package options
+- [FAQ](https://sodapeak-org.vercel.app/#faq): 10 questions
+- [Sources](https://sodapeak-org.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://sodapeak-org.vercel.app/privacy-policy/)
+- [Terms of Use](https://sodapeak-org.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://sodapeak-org.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://sodapeak-org.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://sodapeak-org.vercel.app/shipping-policy/)
+- [Refund Policy](https://sodapeak-org.vercel.app/refund-policy/)
